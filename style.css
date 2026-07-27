@@ -1,0 +1,64 @@
+/* Custom Styling for Handmade Bags */
+body {
+    font-family: Arial, sans-serif;
+    color: #2b2b2b;
+}
+
+/* Navbar */
+.nav-link {
+    font-size: 16px;
+    font-weight: bold;
+
+
+}
+.navbar-nav .nav-link.active {
+    color: blue !important;
+}
+/* Hero Section */
+.hero-section {
+    padding: 130px 50px 70px 150px;
+}
+.btn {
+    background-color: #001be8;
+    border-radius: 15px !important;
+}
+
+.small-text {
+    font-size: 13px;
+    max-width: 320px;
+    line-height: 1.6;
+}
+
+/* Product Section */
+.product-img-box {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.product-img-box img {
+    max-height: 180px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img-box img {
+    transform: scale(1.05);
+}
+
+.product-card h6 {
+    font-size: 15px;
+}
+
+/* Carousel Section */
+.carousel-img {
+    height: 480px;
+    object-fit: cover;
+}
+
+/* Footer Link Hover */
+footer a:hover {
+    color: #001be8 !important;
+}
